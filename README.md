@@ -81,5 +81,11 @@ To integrate and automate SDOH data analytics in a centralized platform that ena
 
 ---
 
-## 📁 Project Structure
+## 👩‍💻 Author
+
+**Isabella Martins-Iwuala**  
+Graduate Reasearch Data Analyst @ Lamar University |Microsoft Certified Data Analyst | Fabric Analytics Engineer | Machine Learning Enthisiast
+📍 Texas, USA  
+🔗 [LinkedIn](https://www.linkedin.com/in/martins-isabella-/)
+
 
