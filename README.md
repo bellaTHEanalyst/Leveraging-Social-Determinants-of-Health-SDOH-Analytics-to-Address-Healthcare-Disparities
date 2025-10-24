@@ -2,7 +2,7 @@
 
 An **end-to-end data analytics solution** developed for **HealthLink Analytics** to unify fragmented health and social datasets, automate data refresh workflows, and deliver **real-time insights on health disparities** through Power BI dashboards.
 
-🎥 **Project Walkthrough:** [👉 Click here to watch the video](YOUR_VIDEO_LINK_HERE)
+🎥 **Project Walkthrough:** [👉 Click here to watch the video](https://drive.google.com/drive/folders/1MOsPHehKJsSDQjDadC9WfR_OyDBy6Ipj?usp=drive_link)
 
 ---
 
